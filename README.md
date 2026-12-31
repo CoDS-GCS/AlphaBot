@@ -1,6 +1,14 @@
-# AlphaBot: A Weak Supervision-based Approach to Improve Chatbots for Code Repositories
+# AlphaBot: Weak Supervision for Software Chatbots
 
-This is the repository that contains (Code + Dataset + Results) of the paper "A Weak Supervision-based Approach to Improve Chatbots for Code Repositories". The README file for Rasa Platform can be found in the `Rasa-Project/README.md` file in this repo. Also, the README file for datasets can be found in the `Dataset/README.md` file in this repository. The README file for resutls can be found in the `Results/README.md` file in this repository. Finally, all the directories in this repo have their own README.md file.
+AlphaBot labels the questions that developers ask a chatbot about a code repository. It uses weak supervision, so chatbot developers do less manual labeling. The labeled questions then train the natural language understanding (NLU) model of the chatbot.
+
+**Paper:** [A Weak Supervision-Based Approach to Improve Chatbots for Code Repositories](https://doi.org/10.1145/3660812), FSE 2024.
+
+**Main result:** AlphaBot improves the F1 score of the NLU model by 0.96% to 35%, on a dataset of 749 queries and 52 intents.
+
+[Installation](#installation) | [Usage](#usage) | [Citation](#citation)
+
+This repository contains the code, the dataset and the results of the paper. Each directory has its own README: [Rasa platform](Rasa-Project/README.md), [datasets](Dataset/README.md) and [results](Results/README.md).
 
 ---
 
@@ -10,10 +18,10 @@ This is the repository that contains (Code + Dataset + Results) of the paper "A 
 - [Installation](#installation)
 - [Usage](#usage)
 - [Folder Structure](#folder-structure)
-- [Important Note About Google Dialogflow](#important-note-about-google-dialogflow)
 - [Features](#features)
 - [FAQ](#faq)
 - [Contributing](#contributing)
+- [Citation](#citation)
 - [License](#license)
 
 ---
@@ -208,6 +216,24 @@ unchanged. You do not need to work directly with this directory.
 ### Step 3
 
 - 🔃 Create a new pull request. To read more about the standard pull requests, follow the instructions here: **[LINK](https://github.com/susam/gitpr)**.
+
+---
+
+## Citation
+
+If you use this work, please cite:
+
+```bibtex
+@article{alphabot,
+  author  = {Farbod Farhour and Ahmad Abdellatif and Essam Mansour and Emad Shihab},
+  title   = {A Weak Supervision-Based Approach to Improve Chatbots for Code Repositories},
+  journal = {Proc. ACM Softw. Eng.},
+  volume  = {1},
+  number  = {FSE},
+  year    = {2024},
+  doi     = {10.1145/3660812}
+}
+```
 
 ---
 
