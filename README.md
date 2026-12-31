@@ -213,9 +213,9 @@ unchanged. You do not need to work directly with this directory.
 
 ## License
 
-[![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square)](LICENSE)
 
-- This project is licensed under the **[MIT license](http://opensource.org/licenses/mit-license.php)**.
+- Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE).
 
 ---
 
